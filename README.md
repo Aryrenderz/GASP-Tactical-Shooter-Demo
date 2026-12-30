@@ -112,6 +112,8 @@ The base project is the unmodified **Game Animation Sample** (motion matching, M
 
 Sliding looks odd in the build version, but works fine on editor (expect animation artifacts). There is currently no restart option on death, so the game must be closed entirely and reopened to play again. Also, the character might fall through the floor while exiting a vehicle, use the *Fly* key to get the character to a certain height to fix it.
 
+<img width="1917" height="987" alt="Screenshot 2026-12-30 202749" src="https://github.com/user-attachments/assets/80d0e042-6973-488b-b978-9b18e3aaa108" />
+
 
 ## 5. Getting started
 
