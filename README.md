@@ -12,15 +12,15 @@ This is an early **test build**. It is built on top of Epic's **Game Animation S
 
 ## Table of Contents
 
-1. [What's in this build]
-2. [Features added to the Game Animation Sample]
-3. [Key Mappings]
-4. [Important Note]
-5. [Getting Started]
-6. [Future Features]
-7. [System Specification]
-8. [Reporting Bugs and Feedback]
-9. [Credits]
+1. What's in this build
+2. Features added to the Game Animation Sample
+3. Key Mappings
+4. Important Note
+5. Getting Started
+6. Future Features
+7. System Specification
+8. Reporting Bugs and Feedback
+9. Credits
 
 ---
 
@@ -137,11 +137,12 @@ Sliding looks odd in the build version, but works fine on editor (expect animati
 
 ## 7. Development System Specifications
 
-|---|---|---|
-| OS | Windows 10 / 11 64-bit | Windows 11 64-bit |
-| CPU |  | i7 10th Gen |
-| GPU | GTX 1650ti |
-| RAM | 16 GB |
+|OS | CPU | GPU | RAM |
+|---|---|---|---|
+| Windows 10 / 11 64-bit | Windows 11 64-bit |
+| i7 10th Gen |
+| GTX 1650ti |
+| 16 GB |
 
 Any system with similar specification or higher should be able to run the game efficiently.
 
