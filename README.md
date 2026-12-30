@@ -139,10 +139,7 @@ Sliding looks odd in the build version, but works fine on editor (expect animati
 
 |OS | CPU | GPU | RAM |
 |---|---|---|---|
-| Windows 10 / 11 64-bit | Windows 11 64-bit |
-| i7 10th Gen |
-| GTX 1650ti |
-| 16 GB |
+| Windows 10 / 11 64-bit | Windows 11 64-bit | i7 10th Gen | GTX 1650ti | 16 GB |
 
 Any system with similar specification or higher should be able to run the game efficiently.
 
