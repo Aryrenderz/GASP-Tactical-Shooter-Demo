@@ -4,7 +4,7 @@
 
 
 **Engine:** Unreal Engine 5.8  | **Platform:** Windows PC
-**Build version:** [v0.0.1-test] | **Download:** [link]
+**Build version:** [v0.0.1-test] | **Download:** [https://github.com/Aryrenderz/GASP-Tactical-Shooter-Demo/releases/download/v1.0.0/Game.7z]
 
 This is an early **test build**. It is built on top of Epic's **Game Animation Sample (GASP)** and adds a weapon system, and stealth-and-combat enemy AI. Expect bugs, placeholder assets and unfinished features. [Important Notes] before launching.
 
